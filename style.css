@@ -1,0 +1,51 @@
+/* Default reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Common styles */
+body {
+  font-family: Arial, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+/* LIGHT THEME */
+body.light {
+  background: #ffffff;
+  color: #111111;
+}
+
+body.light button {
+  background: #111111;
+  color: #ffffff;
+}
+
+/* DARK THEME */
+body.dark {
+  background: #111111;
+  color: #ffffff;
+}
+
+body.dark button {
+  background: #ffffff;
+  color: #111111;
+}
